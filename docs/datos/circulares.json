@@ -4,11 +4,11 @@
   "circulares": [],
   "activacion_enviada": false,
   "revision": {
-    "ultima": "2026-12-16T22:01:13-04:00",
+    "ultima": "2026-12-17T13:36:46-04:00",
     "ultima_exitosa": null,
     "resultado": "error",
     "mensaje": "Servicios Financieros: No se pudo conectar con ASFI (ConnectTimeout)",
-    "fallos_consecutivos": 208,
+    "fallos_consecutivos": 209,
     "alerta_enviada": false
   }
 }
