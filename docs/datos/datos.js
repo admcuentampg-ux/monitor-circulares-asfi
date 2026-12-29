@@ -1,5 +1,5 @@
 window.MONITOR_DATOS = {
-  "generado_en": "2026-12-29T00:08:23-04:00",
+  "generado_en": "2026-12-29T15:35:26-04:00",
   "zona_horaria": "America/La_Paz",
   "horario": {
     "dias": [
@@ -32,7 +32,7 @@ window.MONITOR_DATOS = {
   ],
   "circulares": [],
   "revision": {
-    "ultima": "2026-12-29T00:08:23-04:00",
+    "ultima": "2026-12-29T15:35:26-04:00",
     "ultima_exitosa": null,
     "resultado": "error",
     "mensaje": "Servicios Financieros: No se pudo conectar con ASFI (ConnectTimeout)"
